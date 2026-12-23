@@ -1,0 +1,104 @@
+{
+  "solver": "hard_mode_max_entropy_baseline",
+  "mode": "hard",
+  "num_answers": 2315,
+  "num_guesses_pool": 14855,
+  "max_allowed_guesses": 6,
+  "opening_guess": "tarse",
+  "opening_entropy_bits": 5.946725,
+  "opening_expected_remaining": 66.044492,
+  "wins": 2309,
+  "losses": 6,
+  "win_rate": 0.997408,
+  "avg_guesses_all": 3.539093,
+  "avg_guesses_solved_only": 3.5301,
+  "max_guesses": 7,
+  "distribution": {
+    "1": 0,
+    "2": 118,
+    "3": 1060,
+    "4": 954,
+    "5": 143,
+    "6": 34,
+    "losses": 6
+  },
+  "distribution_including_beyond_6": {
+    "1": 0,
+    "2": 118,
+    "3": 1060,
+    "4": 954,
+    "5": 143,
+    "6": 34,
+    "7": 6
+  },
+  "hard_mode_violations": 0,
+  "failed_words": [
+    {
+      "word": "boxer",
+      "guesses": 7
+    },
+    {
+      "word": "grown",
+      "guesses": 7
+    },
+    {
+      "word": "hound",
+      "guesses": 7
+    },
+    {
+      "word": "joker",
+      "guesses": 7
+    },
+    {
+      "word": "patch",
+      "guesses": 7
+    },
+    {
+      "word": "willy",
+      "guesses": 7
+    }
+  ],
+  "top_second_guesses": [
+    {
+      "word": "colin",
+      "count": 227
+    },
+    {
+      "word": "lined",
+      "count": 116
+    },
+    {
+      "word": "rider",
+      "count": 113
+    },
+    {
+      "word": "aloin",
+      "count": 98
+    },
+    {
+      "word": "prion",
+      "count": 93
+    },
+    {
+      "word": "guile",
+      "count": 87
+    },
+    {
+      "word": "spink",
+      "count": 83
+    },
+    {
+      "word": "litho",
+      "count": 78
+    },
+    {
+      "word": "brand",
+      "count": 70
+    },
+    {
+      "word": "caman",
+      "count": 66
+    }
+  ],
+  "runtime_seconds": 5.26
+}

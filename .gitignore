@@ -1,1 +1,9 @@
 plan.md
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+ml/*.npy
+ml/*.npz
+ml/*.pt
